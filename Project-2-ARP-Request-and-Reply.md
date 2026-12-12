@@ -111,17 +111,6 @@ The capture showed the full ARP process: an empty cache, a broadcast request, a 
 
 ## Evidence
 
-Add your screenshots here:
-
-- [ ] `ip a` on both machines (IP and MAC)
-- [ ] Empty `ip neigh` before the test
-- [ ] Wireshark: filtered ARP list (request and reply)
-- [ ] Wireshark: packet 1 expanded (Ethernet II destination `ff:ff:ff:ff:ff:ff`, ARP opcode 1)
-- [ ] Wireshark: packet 2 expanded (ARP opcode 2)
-- [ ] `ip neigh` after the ping
-- [ ] `arping` terminal output
-- [ ] Wireshark: arping capture
-- [ ] Capture file(s): `arp-capture.pcapng`, `arp-arping-capture.pcapng`
 
 ## Skills Demonstrated
 Wireshark packet analysis, ARP and Ethernet fundamentals, Linux networking commands, VirtualBox lab setup and troubleshooting, network security awareness.
